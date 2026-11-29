@@ -1,11 +1,11 @@
 {
- "maj": 1795971347065,
- "du": 1795366547065,
- "au": 1795971347065,
+ "maj": 1795974994517,
+ "du": 1795370194517,
+ "au": 1795974994517,
  "verif": {
   "agents": {
    "ok": true,
-   "n": 590
+   "n": 593
   },
   "familles": {
    "ok": true,
@@ -16,16 +16,16 @@
   "nom": "Agents actuels",
   "note": "avec frais",
   "n": 3,
-  "gagnants": 1,
-  "reussite": 0.3333333333333333,
-  "gainMoy": 196.8384,
-  "perteMoy": -55.0763,
-  "esperance": 28.89526666666665,
-  "total": 86.68580000000001,
+  "gagnants": 0,
+  "reussite": 0,
+  "gainMoy": 0,
+  "perteMoy": -45.804300000000005,
+  "esperance": -45.804300000000005,
+  "total": -137.4129,
   "erreurs": [
    {
     "cause": "mauvaise entrée",
-    "n": 1
+    "n": 2
    },
    {
     "cause": "stop touché",
