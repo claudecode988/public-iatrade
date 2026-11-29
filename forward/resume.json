@@ -1,5 +1,5 @@
 {
- "maj": 1795964433294,
+ "maj": 1795968021355,
  "debut": 1793211782409,
  "geleeLe": "2026-10-28T18:21:56Z",
  "tf": "1 h",
@@ -10,8 +10,8 @@
   "heures",
   "fee"
  ],
- "decisions": 589,
- "passages": 570,
+ "decisions": 590,
+ "passages": 571,
  "trades": 8,
  "frais": 47.43,
  "glissement": 23.72,
@@ -21,9 +21,9 @@
  "gagne": 455.03,
  "perdu": -290.43,
  "pf": 1.567,
- "valeur": 10154.71,
+ "valeur": 10150.77,
  "plusHaut": 10383.45,
- "baisse": 0.022,
+ "baisse": 0.0224,
  "position": {
   "paire": "ETHUSDT",
   "sens": "short",
@@ -33,6 +33,6 @@
  },
  "retardMedianS": 41,
  "retardMaxS": 3507,
- "dernierHash": "00b32f47f6726501c142bff03f2700ad2aeb7bc6b4772a4372eacfcf3b1638c7",
+ "dernierHash": "94efd3a432b9e2fbe9781bd7835f216b27c84e7619791aac16d808c77ce9dea6",
  "faux": false
 }
