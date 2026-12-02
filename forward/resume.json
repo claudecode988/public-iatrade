@@ -1,5 +1,5 @@
 {
- "maj": 1796205633825,
+ "maj": 1796209212206,
  "debut": 1793211782409,
  "geleeLe": "2026-10-28T18:21:56Z",
  "tf": "1 h",
@@ -10,8 +10,8 @@
   "heures",
   "fee"
  ],
- "decisions": 658,
- "passages": 637,
+ "decisions": 659,
+ "passages": 638,
  "trades": 9,
  "frais": 53.45,
  "glissement": 26.73,
@@ -21,12 +21,18 @@
  "gagne": 455.03,
  "perdu": -317.69,
  "pf": 1.432,
- "valeur": 10137.34,
+ "valeur": 10132.83,
  "plusHaut": 10383.45,
- "baisse": 0.0237,
- "position": null,
+ "baisse": 0.0241,
+ "position": {
+  "paire": "DOTUSDT",
+  "sens": "short",
+  "taille": 3000,
+  "entree": 0.6606695,
+  "stop": 0.67422
+ },
  "retardMedianS": 41,
  "retardMaxS": 3475,
- "dernierHash": "d75f4191f036cc15142326037c2d129bfa11264c3ea3be3d6a08430d18b8247d",
+ "dernierHash": "7de2c6b0876dbe3ff1e49fb829c6395d4dc55b4f50c0e3c7f538547e1a96898c",
  "faux": false
 }
