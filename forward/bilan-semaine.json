@@ -1,11 +1,11 @@
 {
- "maj": 1796222292187,
- "du": 1795617492187,
- "au": 1796222292187,
+ "maj": 1796225927668,
+ "du": 1795621127668,
+ "au": 1796225927668,
  "verif": {
   "agents": {
    "ok": true,
-   "n": 662
+   "n": 666
   },
   "familles": {
    "ok": true,
@@ -15,13 +15,13 @@
  "agents": {
   "nom": "Agents actuels",
   "note": "avec frais",
-  "n": 3,
+  "n": 4,
   "gagnants": 0,
   "reussite": 0,
   "gainMoy": 0,
-  "perteMoy": -45.804300000000005,
-  "esperance": -45.804300000000005,
-  "total": -137.4129,
+  "perteMoy": -51.634375000000006,
+  "esperance": -51.634375000000006,
+  "total": -206.53750000000002,
   "erreurs": [
    {
     "cause": "mauvaise entrée",
@@ -29,7 +29,7 @@
    },
    {
     "cause": "stop touché",
-    "n": 1
+    "n": 2
    }
   ],
   "action": "Entrées trop tôt : demander une confirmation de plus avant d’entrer (liste de contrôle 3 sur 4)."
