@@ -1,5 +1,5 @@
 {
- "maj": 1796295607030,
+ "maj": 1796299279274,
  "debut": 1793211782409,
  "geleeLe": "2026-10-28T18:21:56Z",
  "tf": "1 h",
@@ -10,8 +10,8 @@
   "heures",
   "fee"
  ],
- "decisions": 686,
- "passages": 662,
+ "decisions": 687,
+ "passages": 663,
  "trades": 10,
  "frais": 59.52,
  "glissement": 29.76,
@@ -21,9 +21,9 @@
  "gagne": 455.03,
  "perdu": -386.82,
  "pf": 1.176,
- "valeur": 10262.34,
+ "valeur": 10258.78,
  "plusHaut": 10383.45,
- "baisse": 0.0117,
+ "baisse": 0.012,
  "position": {
   "paire": "LTCUSDT",
   "sens": "short",
@@ -33,6 +33,6 @@
  },
  "retardMedianS": 39,
  "retardMaxS": 3475,
- "dernierHash": "52b12f65ce3a4b2dabeac360caa3b278f63d0c9b10e328d541c447c83c877e2f",
+ "dernierHash": "efaa882860fab784744e568652a52d80a772f1caa2ff51e8723b581f5a5e9860",
  "faux": false
 }
