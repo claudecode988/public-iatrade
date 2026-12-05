@@ -1,6 +1,6 @@
 {
- "maj": 1796342456957,
- "jourCalcul": 1796256000000,
+ "maj": 1796428838438,
+ "jourCalcul": null,
  "strategie": "A2",
  "nom": "Agents version 2 (règles du dossier)",
  "depuis": "2026-11-02T00:00:00Z",
@@ -13,7 +13,7 @@
  ],
  "propositions": {
   "BTCUSDT": {
-   "jour": 1796256000000,
+   "jour": 1796342400000,
    "papier": false,
    "valeur": 10000,
    "baisse": 0,
@@ -21,7 +21,7 @@
    "bloque": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "paire": "BTCUSDT",
    "action": "RIEN",
-   "prix": 52853.16,
+   "prix": 45500,
    "raison": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "suivi": {
     "fermes": [],
@@ -35,29 +35,12 @@
    "controle": false
   },
   "EURUSD": {
-   "jour": 1796256000000,
-   "papier": false,
-   "valeur": 10000,
-   "baisse": 0,
-   "arret": null,
-   "bloque": "",
    "paire": "EURUSD",
-   "action": "RIEN",
-   "prix": 1.0844104290008545,
-   "raison": "aucun signal aujourd’hui",
-   "suivi": {
-    "fermes": [],
-    "ouvert": null
-   },
-   "source": "Yahoo Finance (journalier, plus haut et plus bas inclus)",
-   "couts": {
-    "fee": 0,
-    "slip": 0.02
-   },
-   "controle": false
+   "erreur": "données insuffisantes (dernière journée pas encore publiée par les sources) : nouvel essai dans 15 min",
+   "source": "Yahoo Finance : dernière journée 2026-12-03, en retard ; Stooq : réponse inutilisable ; BCE injoignable"
   },
   "ETHUSDT": {
-   "jour": 1796256000000,
+   "jour": 1796342400000,
    "papier": false,
    "valeur": 10000,
    "baisse": 0,
@@ -65,7 +48,7 @@
    "bloque": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "paire": "ETHUSDT",
    "action": "RIEN",
-   "prix": 1614.46,
+   "prix": 1414.43,
    "raison": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "suivi": {
     "fermes": [],
@@ -81,8 +64,8 @@
  },
  "tests": {
   "BTCUSDT": {
-   "du": 1638745200000,
-   "au": 1796338800000,
+   "du": 1638831600000,
+   "au": 1796425200000,
    "lignes": [
     {
      "id": "S2",
@@ -93,13 +76,13 @@
      "expR": -0.00042753911676214525,
      "wrT": 0.6,
      "arret": null,
-     "ent": 117.29086338487832,
-     "test": -106.12086718267346,
+     "ent": 113.2640568409006,
+     "test": -69.34974593709558,
      "cout2": -332.18383973076925,
      "sansFrais": 364.0233780225153,
      "sharpe": 0.0010462967219822053,
-     "chanceGain": 0.529,
-     "dd95": 0.07889073784025233
+     "chanceGain": 0.5349999999999999,
+     "dd95": 0.07943150486023998
     },
     {
      "id": "A2",
@@ -110,13 +93,13 @@
      "expR": 0.5232769342055223,
      "wrT": 0.36,
      "arret": null,
-     "ent": 1490.3985857557818,
+     "ent": 1477.9033725767458,
      "test": -78.30010910053352,
      "cout2": 1183.6833319696489,
      "sansFrais": 1477.9647289247278,
      "sharpe": 0.0278031590129268,
-     "chanceGain": 0.88,
-     "dd95": 0.14255617720301994
+     "chanceGain": 0.873,
+     "dd95": 0.14071498537883892
     },
     {
      "id": "S5",
@@ -127,76 +110,19 @@
      "expR": 1.9253046120591848,
      "wrT": 0.6,
      "arret": null,
-     "ent": 1664.25385068357,
-     "test": -580.5547320321075,
+     "ent": 1648.001737663748,
+     "test": -507.19201915648773,
      "cout2": 927.8627239068555,
      "sansFrais": 979.4196758679063,
      "sharpe": 0.0164129868791807,
-     "chanceGain": 0.729,
-     "dd95": 0.2174871314343838
-    }
-   ]
-  },
-  "EURUSD": {
-   "du": 1575068400000,
-   "au": 1796338800000,
-   "lignes": [
-    {
-     "id": "S2",
-     "nom": "S2 · Retour à la moyenne (RSI 2)",
-     "pnl": -180.58294455502983,
-     "dd": 0.0405896266987148,
-     "nT": 131,
-     "expR": -0.01989467617021455,
-     "wrT": 0.5877862595419847,
-     "arret": null,
-     "ent": -8.67239027148571,
-     "test": -172.05977123216508,
-     "cout2": -366.27475212895297,
-     "sansFrais": 8.657087024101202,
-     "sharpe": -0.012279821463335573,
-     "chanceGain": 0.272,
-     "dd95": 0.08553349460707078
-    },
-    {
-     "id": "A2",
-     "nom": "Agents version 2 (règles du dossier)",
-     "pnl": 9.292165671879047,
-     "dd": 0.03880263609067872,
-     "nT": 19,
-     "expR": -0.0480353033626943,
-     "wrT": 0.2631578947368421,
-     "arret": null,
-     "ent": -11.538455981139123,
-     "test": 20.854684739206277,
-     "cout2": -28.51613239825383,
-     "sansFrais": 47.23624584934805,
-     "sharpe": 0.0010180328240377062,
-     "chanceGain": 0.492,
-     "dd95": 0.0782279073312673
-    },
-    {
-     "id": "S5",
-     "nom": "S5 · Rotation momentum mensuelle",
-     "pnl": 72.89621868440736,
-     "dd": 0.06642166652090022,
-     "nT": 10,
-     "expR": -0.0998190898876179,
-     "wrT": 0.2,
-     "arret": null,
-     "ent": -191.47142536024694,
-     "test": 273.9548566742815,
-     "cout2": 52.76452507801332,
-     "sansFrais": 93.06418923329329,
-     "sharpe": 0.0033620087335701292,
-     "chanceGain": 0.5329999999999999,
-     "dd95": 0.12370320711201091
+     "chanceGain": 0.735,
+     "dd95": 0.21952074994454587
     }
    ]
   },
   "ETHUSDT": {
-   "du": 1638745200000,
-   "au": 1796338800000,
+   "du": 1638831600000,
+   "au": 1796425200000,
    "lignes": [
     {
      "id": "S2",
@@ -212,8 +138,8 @@
      "cout2": -379.0604187260669,
      "sansFrais": 51.703618032623126,
      "sharpe": -0.00910634418697378,
-     "chanceGain": 0.33999999999999997,
-     "dd95": 0.0988745059549452
+     "chanceGain": 0.346,
+     "dd95": 0.09632525700630062
     },
     {
      "id": "A2",
@@ -229,8 +155,8 @@
      "cout2": 704.8299665351187,
      "sansFrais": 852.0894597131701,
      "sharpe": 0.020670317970377397,
-     "chanceGain": 0.777,
-     "dd95": 0.1493934147753129
+     "chanceGain": 0.771,
+     "dd95": 0.1489320055585394
     },
     {
      "id": "S5",
@@ -246,20 +172,12 @@
      "cout2": -224.87687075234498,
      "sansFrais": -208.63859685941134,
      "sharpe": -0.0017931109009540068,
-     "chanceGain": 0.41800000000000004,
-     "dd95": 0.2831111830419565
+     "chanceGain": 0.45299999999999996,
+     "dd95": 0.28276700186409426
     }
    ]
   }
  },
- "controleEURUSDT": {
-  "jour": 1796256000000,
-  "binance": 1.0828,
-  "reference": 1.0844104290008545,
-  "ecart": -0.0014850733244407,
-  "ecartMax30j": 0.028096232726851023,
-  "source": "Yahoo Finance (journalier, plus haut et plus bas inclus)",
-  "alerte": "écart de plus de 1 % entre Binance EURUSDT et le vrai taux : les trades des agents sur l’euro-dollar sont à lire avec prudence"
- },
+ "controleEURUSDT": null,
  "faux": false
 }
