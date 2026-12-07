@@ -1,6 +1,6 @@
 {
- "maj": 1796515255237,
- "jourCalcul": 1796428800000,
+ "maj": 1796601619742,
+ "jourCalcul": 1796515200000,
  "strategie": "A2",
  "nom": "Agents version 2 (règles du dossier)",
  "depuis": "2026-11-02T00:00:00Z",
@@ -13,7 +13,7 @@
  ],
  "propositions": {
   "BTCUSDT": {
-   "jour": 1796428800000,
+   "jour": 1796515200000,
    "papier": false,
    "valeur": 10000,
    "baisse": 0,
@@ -21,7 +21,7 @@
    "bloque": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "paire": "BTCUSDT",
    "action": "RIEN",
-   "prix": 43078.71,
+   "prix": 46428.74,
    "raison": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "suivi": {
     "fermes": [],
@@ -57,7 +57,7 @@
    "controle": false
   },
   "ETHUSDT": {
-   "jour": 1796428800000,
+   "jour": 1796515200000,
    "papier": false,
    "valeur": 10000,
    "baisse": 0,
@@ -65,7 +65,7 @@
    "bloque": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "paire": "ETHUSDT",
    "action": "RIEN",
-   "prix": 1329.78,
+   "prix": 1431.96,
    "raison": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "suivi": {
     "fermes": [],
@@ -81,8 +81,8 @@
  },
  "tests": {
   "BTCUSDT": {
-   "du": 1638918000000,
-   "au": 1796511600000,
+   "du": 1639004400000,
+   "au": 1796598000000,
    "lignes": [
     {
      "id": "S2",
@@ -93,13 +93,13 @@
      "expR": -0.00042753911676214525,
      "wrT": 0.6,
      "arret": null,
-     "ent": 72.45122249467568,
+     "ent": 108.03575172522687,
      "test": -112.88539947354002,
      "cout2": -332.18383973076925,
      "sansFrais": 364.0233780225153,
      "sharpe": 0.0010462967219822053,
-     "chanceGain": 0.546,
-     "dd95": 0.08051127784142284
+     "chanceGain": 0.5389999999999999,
+     "dd95": 0.07967809823712128
     },
     {
      "id": "A2",
@@ -115,8 +115,8 @@
      "cout2": 1183.6833319696489,
      "sansFrais": 1477.9647289247278,
      "sharpe": 0.0278031590129268,
-     "chanceGain": 0.865,
-     "dd95": 0.1392835249147495
+     "chanceGain": 0.88,
+     "dd95": 0.14116334762078422
     },
     {
      "id": "S5",
@@ -127,13 +127,13 @@
      "expR": 1.9253046120591848,
      "wrT": 0.6,
      "arret": null,
-     "ent": 1571.8070672998983,
-     "test": -559.7108309632149,
+     "ent": 1638.2408624089003,
+     "test": -586.09841618071,
      "cout2": 927.8627239068555,
      "sansFrais": 979.4196758679063,
-     "sharpe": 0.0164129868791807,
-     "chanceGain": 0.737,
-     "dd95": 0.2176050227250732
+     "sharpe": 0.016412986879180705,
+     "chanceGain": 0.735,
+     "dd95": 0.22324883714087412
     }
    ]
   },
@@ -195,8 +195,8 @@
    ]
   },
   "ETHUSDT": {
-   "du": 1638918000000,
-   "au": 1796511600000,
+   "du": 1639004400000,
+   "au": 1796598000000,
    "lignes": [
     {
      "id": "S2",
@@ -212,8 +212,8 @@
      "cout2": -379.0604187260669,
      "sansFrais": 51.703618032623126,
      "sharpe": -0.00910634418697378,
-     "chanceGain": 0.345,
-     "dd95": 0.09699751216234181
+     "chanceGain": 0.35,
+     "dd95": 0.09379073775929533
     },
     {
      "id": "A2",
@@ -229,8 +229,8 @@
      "cout2": 704.8299665351187,
      "sansFrais": 852.0894597131701,
      "sharpe": 0.020670317970377397,
-     "chanceGain": 0.788,
-     "dd95": 0.14831589282740495
+     "chanceGain": 0.774,
+     "dd95": 0.14657279662098782
     },
     {
      "id": "S5",
@@ -246,8 +246,8 @@
      "cout2": 62.27973759705674,
      "sansFrais": 73.39303104922874,
      "sharpe": 0.00289904107325579,
-     "chanceGain": 0.517,
-     "dd95": 0.2566800781263379
+     "chanceGain": 0.532,
+     "dd95": 0.2711807529343389
     }
    ]
   }
