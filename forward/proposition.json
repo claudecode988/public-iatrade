@@ -1,6 +1,6 @@
 {
- "maj": 1796688021109,
- "jourCalcul": 1796601600000,
+ "maj": 1796774438182,
+ "jourCalcul": 1796688000000,
  "strategie": "A2",
  "nom": "Agents version 2 (règles du dossier)",
  "depuis": "2026-11-02T00:00:00Z",
@@ -13,7 +13,7 @@
  ],
  "propositions": {
   "BTCUSDT": {
-   "jour": 1796601600000,
+   "jour": 1796688000000,
    "papier": false,
    "valeur": 10000,
    "baisse": 0,
@@ -21,7 +21,7 @@
    "bloque": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "paire": "BTCUSDT",
    "action": "RIEN",
-   "prix": 47428.06,
+   "prix": 47328.08,
    "raison": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "suivi": {
     "fermes": [],
@@ -35,21 +35,21 @@
    "controle": false
   },
   "EURUSD": {
-   "jour": 1796601600000,
+   "jour": 1796688000000,
    "papier": false,
    "valeur": 10000,
    "baisse": 0,
    "arret": null,
-   "bloque": "",
+   "bloque": "annonce de la Fed le 09/12 : pas d’entrée la veille",
    "paire": "EURUSD",
    "action": "RIEN",
-   "prix": 1.0865,
-   "raison": "aucun signal aujourd’hui",
+   "prix": 1.0846,
+   "raison": "annonce de la Fed le 09/12 : pas d’entrée la veille",
    "suivi": {
     "fermes": [],
     "ouvert": null
    },
-   "source": "BCE via frankfurter.app (clôture seule : plus haut et plus bas inconnus) — Yahoo Finance : dernière journée 2026-12-04, en retard ; Stooq : réponse inutilisable",
+   "source": "BCE via frankfurter.app (clôture seule : plus haut et plus bas inconnus) — Yahoo Finance : dernière journée 2026-12-07, en retard ; Stooq : réponse inutilisable",
    "couts": {
     "fee": 0,
     "slip": 0.02
@@ -57,7 +57,7 @@
    "controle": false
   },
   "ETHUSDT": {
-   "jour": 1796601600000,
+   "jour": 1796688000000,
    "papier": false,
    "valeur": 10000,
    "baisse": 0,
@@ -65,7 +65,7 @@
    "bloque": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "paire": "ETHUSDT",
    "action": "RIEN",
-   "prix": 1442.96,
+   "prix": 1429.18,
    "raison": "marché du bitcoin baissier (sous sa moyenne 50 jours)",
    "suivi": {
     "fermes": [],
@@ -81,8 +81,8 @@
  },
  "tests": {
   "BTCUSDT": {
-   "du": 1639090800000,
-   "au": 1796684400000,
+   "du": 1639177200000,
+   "au": 1796770800000,
    "lignes": [
     {
      "id": "S2",
@@ -98,8 +98,8 @@
      "cout2": -332.18383973076925,
      "sansFrais": 364.0233780225153,
      "sharpe": 0.0010462967219822053,
-     "chanceGain": 0.519,
-     "dd95": 0.08196421142962583
+     "chanceGain": 0.516,
+     "dd95": 0.08014407037706216
     },
     {
      "id": "A2",
@@ -110,13 +110,13 @@
      "expR": 0.5232769342055223,
      "wrT": 0.36,
      "arret": null,
-     "ent": 1412.6954843630447,
+     "ent": 1416.4953487488783,
      "test": -156.97755635186513,
      "cout2": 1183.6833319696489,
      "sansFrais": 1477.9647289247278,
      "sharpe": 0.0278031590129268,
-     "chanceGain": 0.888,
-     "dd95": 0.13871235826632666
+     "chanceGain": 0.875,
+     "dd95": 0.14041450012556045
     },
     {
      "id": "S5",
@@ -127,19 +127,19 @@
      "expR": 1.9253046120591848,
      "wrT": 0.6,
      "arret": null,
-     "ent": 1668.442409023428,
-     "test": -598.1642841693028,
+     "ent": 1672.7884625102652,
+     "test": -649.6218496129277,
      "cout2": 927.8627239068555,
      "sansFrais": 979.4196758679063,
      "sharpe": 0.016412986879180705,
-     "chanceGain": 0.758,
-     "dd95": 0.2154721325957821
+     "chanceGain": 0.741,
+     "dd95": 0.23191351302179905
     }
    ]
   },
   "EURUSD": {
-   "du": 1607554800000,
-   "au": 1796684400000,
+   "du": 1607641200000,
+   "au": 1796770800000,
    "lignes": [
     {
      "id": "S2",
@@ -155,8 +155,8 @@
      "cout2": -187.10984822562023,
      "sansFrais": 115.73534000616564,
      "sharpe": -0.0027844749206801037,
-     "chanceGain": 0.43799999999999994,
-     "dd95": 0.05951244532767185
+     "chanceGain": 0.44299999999999995,
+     "dd95": 0.0591393268218684
     },
     {
      "id": "A2",
@@ -172,8 +172,8 @@
      "cout2": -290.88052416810024,
      "sansFrais": -197.20531949588622,
      "sharpe": -0.017328392464798406,
-     "chanceGain": 0.237,
-     "dd95": 0.09111566028370854
+     "chanceGain": 0.22899999999999998,
+     "dd95": 0.08999296188529253
     },
     {
      "id": "S5",
@@ -189,14 +189,14 @@
      "cout2": -90.01224139016995,
      "sansFrais": -62.219825591493645,
      "sharpe": -0.0026003196924611048,
-     "chanceGain": 0.469,
-     "dd95": 0.11705765198257644
+     "chanceGain": 0.45799999999999996,
+     "dd95": 0.11776727168654065
     }
    ]
   },
   "ETHUSDT": {
-   "du": 1639090800000,
-   "au": 1796684400000,
+   "du": 1639177200000,
+   "au": 1796770800000,
    "lignes": [
     {
      "id": "S2",
@@ -212,8 +212,8 @@
      "cout2": -379.0604187260669,
      "sansFrais": 51.703618032623126,
      "sharpe": -0.00910634418697378,
-     "chanceGain": 0.345,
-     "dd95": 0.09511718414781212
+     "chanceGain": 0.376,
+     "dd95": 0.09668363220933761
     },
     {
      "id": "A2",
@@ -229,8 +229,8 @@
      "cout2": 704.8299665351187,
      "sansFrais": 852.0894597131701,
      "sharpe": 0.020670317970377397,
-     "chanceGain": 0.78,
-     "dd95": 0.14577223397970446
+     "chanceGain": 0.774,
+     "dd95": 0.1435259004080216
     },
     {
      "id": "S5",
@@ -242,23 +242,23 @@
      "wrT": 0.6666666666666666,
      "arret": "2025-11-04T23:00:00.000Z",
      "ent": 194.44078238127076,
-     "test": -491.8924681793378,
+     "test": -565.6648358231632,
      "cout2": 62.27973759705674,
      "sansFrais": 73.39303104922874,
      "sharpe": 0.002899041073255791,
-     "chanceGain": 0.5329999999999999,
-     "dd95": 0.2601206291361999
+     "chanceGain": 0.516,
+     "dd95": 0.2664460292450501
     }
    ]
   }
  },
  "controleEURUSDT": {
-  "jour": 1796601600000,
-  "binance": 1.087,
-  "reference": 1.0865,
-  "ecart": 0.00046019328117807845,
+  "jour": 1796688000000,
+  "binance": 1.0869,
+  "reference": 1.0846,
+  "ecart": 0.0021205974552829243,
   "ecartMax30j": 0.029090583601861786,
-  "source": "BCE via frankfurter.app (clôture seule : plus haut et plus bas inconnus) — Yahoo Finance : dernière journée 2026-12-04, en retard ; Stooq : réponse inutilisable",
+  "source": "BCE via frankfurter.app (clôture seule : plus haut et plus bas inconnus) — Yahoo Finance : dernière journée 2026-12-07, en retard ; Stooq : réponse inutilisable",
   "alerte": "écart de plus de 1 % entre Binance EURUSDT et le vrai taux : les trades des agents sur l’euro-dollar sont à lire avec prudence"
  },
  "faux": false
