@@ -1,5 +1,5 @@
 {
- "maj": 1796821207396,
+ "maj": 1796824852932,
  "debut": 1793211782409,
  "geleeLe": "2026-10-28T18:21:56Z",
  "tf": "1 h",
@@ -10,8 +10,8 @@
   "heures",
   "fee"
  ],
- "decisions": 843,
- "passages": 808,
+ "decisions": 844,
+ "passages": 809,
  "trades": 14,
  "frais": 82.17,
  "glissement": 41.08,
@@ -25,8 +25,8 @@
  "plusHaut": 10827.61,
  "baisse": 0.0352,
  "position": null,
- "retardMedianS": 32,
+ "retardMedianS": 33,
  "retardMaxS": 95,
- "dernierHash": "13f7febd91ba42fd24567bf6d14e608aa865a11a9c461d48ccd6cb2270daede9",
+ "dernierHash": "63a609c4effd184f1f81a6b91c9a6ad768b5cd032dd007f156003f3e5e7396df",
  "faux": false
 }
