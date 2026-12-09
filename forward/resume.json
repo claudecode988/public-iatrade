@@ -1,5 +1,5 @@
 {
- "maj": 1796814043863,
+ "maj": 1796817625027,
  "debut": 1793211782409,
  "geleeLe": "2026-10-28T18:21:56Z",
  "tf": "1 h",
@@ -10,8 +10,8 @@
   "heures",
   "fee"
  ],
- "decisions": 838,
- "passages": 806,
+ "decisions": 839,
+ "passages": 807,
  "trades": 13,
  "frais": 76.11,
  "glissement": 38.05,
@@ -21,12 +21,18 @@
  "gagne": 1029.97,
  "perdu": -514.16,
  "pf": 2.003,
- "valeur": 10515.81,
+ "valeur": 10511.31,
  "plusHaut": 10827.61,
- "baisse": 0.0288,
- "position": null,
+ "baisse": 0.0292,
+ "position": {
+  "paire": "ATOMUSDT",
+  "sens": "short",
+  "taille": 3000,
+  "entree": 0.9985005,
+  "stop": 1.01898
+ },
  "retardMedianS": 33,
  "retardMaxS": 95,
- "dernierHash": "e7b32b330a157c13a837c848adf5468d26428a8e546ee1d8606751238998521a",
+ "dernierHash": "84c493fd6e2941e5dfc74dec518d0d2d443dc32bd71a961cec49496470da7ed9",
  "faux": false
 }
