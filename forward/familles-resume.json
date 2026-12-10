@@ -1,7 +1,7 @@
 {
- "maj": 1796907625114,
+ "maj": 1796911233617,
  "debut": 1792195251497,
- "heure": "2026-12-10T12:00:00.000Z",
+ "heure": "2026-12-10T13:00:00.000Z",
  "pairs": 16,
  "dernierHash": "f80bf3919d12a1145b60a4327439ffa7e457a7a230fc7f0f4de6ea8d125f47e7",
  "faux": false,
@@ -9,13 +9,13 @@
   {
    "id": "tendance",
    "nom": "Suivi de tendance lent",
-   "valeur": 9022.76,
+   "valeur": 9022.03,
    "dd": 0.1025,
    "investi": 0.062,
    "n": 83,
    "frais": 68.64,
    "debut": 1792195251497,
-   "jours": 54.54,
+   "jours": 54.58,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -30,7 +30,7 @@
    "n": 540,
    "frais": 424.95,
    "debut": 1792195251497,
-   "jours": 54.54,
+   "jours": 54.58,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -45,7 +45,7 @@
    "n": 53,
    "frais": 16.63,
    "debut": 1792195251497,
-   "jours": 54.54,
+   "jours": 54.58,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -54,13 +54,13 @@
   {
    "id": "bh",
    "nom": "Acheter et garder",
-   "valeur": 6205.14,
+   "valeur": 6211.13,
    "dd": 0.4508,
    "investi": 1.002,
    "n": 16,
    "frais": 15,
    "debut": 1792195251497,
-   "jours": 54.54,
+   "jours": 54.58,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -69,13 +69,13 @@
   {
    "id": "regime",
    "nom": "Tendance lente + régime du bitcoin",
-   "valeur": 9832.04,
-   "dd": 0.0168,
+   "valeur": 9831.25,
+   "dd": 0.0169,
    "investi": 0.062,
    "n": 15,
    "frais": 13.77,
    "debut": 1793610833695,
-   "jours": 38.16,
+   "jours": 38.2,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -89,8 +89,8 @@
     "EUR/USD : tendance haussière (le bitcoin ne compte pas pour une monnaie) : détenu"
    ],
    "focus": {
-    "valeur": 9771.07,
-    "dd": 0.0231,
+    "valeur": 9764.77,
+    "dd": 0.0235,
     "frais": 49.19,
     "hist": [
      [
@@ -247,7 +247,7 @@
      ],
      [
       "2026-12-10",
-      9771.07
+      9764.77
      ]
     ],
     "nTrades": 4,
@@ -308,18 +308,18 @@
     "ouvertes": [
      {
       "paire": "EURUSDT",
-      "valeur": 4886.5,
+      "valeur": 4880.2,
       "entree": 1.0868,
       "depuis": 1796806800000
      }
     ],
     "debut": 1793610833695,
-    "jours": 38.16,
+    "jours": 38.2,
     "arret": null
    },
    "demo": {
-    "valeur": 9819.91,
-    "dd": 0.0182,
+    "valeur": 9813.58,
+    "dd": 0.0186,
     "frais": 0,
     "hist": [
      [
@@ -476,7 +476,7 @@
      ],
      [
       "2026-12-10",
-      9819.91
+      9813.58
      ]
     ],
     "nTrades": 4,
@@ -537,7 +537,7 @@
     "ouvertes": [
      {
       "paire": "EURUSDT",
-      "valeur": 4907.24,
+      "valeur": 4900.91,
       "entree": 1.0868,
       "depuis": 1796806800000
      }
@@ -547,13 +547,13 @@
   {
    "id": "volcible",
    "nom": "Tendance lente + volatilité cible",
-   "valeur": 9146.43,
+   "valeur": 9145.69,
    "dd": 0.0882,
    "investi": 0.062,
    "n": 93,
    "frais": 63.62,
    "debut": 1792195251497,
-   "jours": 54.54,
+   "jours": 54.58,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -562,13 +562,13 @@
   {
    "id": "prudente",
    "nom": "Prudente (tendance + régime + volatilité cible + pause Fed)",
-   "valeur": 9848.21,
-   "dd": 0.0152,
+   "valeur": 9847.42,
+   "dd": 0.0153,
    "investi": 0.062,
    "n": 15,
    "frais": 12.63,
    "debut": 1793610833695,
-   "jours": 38.16,
+   "jours": 38.2,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -582,8 +582,8 @@
     "EUR/USD : tendance haussière (le bitcoin ne compte pas pour une monnaie) : détenu (part réduite si le marché est agité)"
    ],
    "focus": {
-    "valeur": 9763.89,
-    "dd": 0.0238,
+    "valeur": 9757.6,
+    "dd": 0.0242,
     "frais": 49.19,
     "hist": [
      [
@@ -740,7 +740,7 @@
      ],
      [
       "2026-12-10",
-      9763.89
+      9757.6
      ]
     ],
     "nTrades": 4,
@@ -801,18 +801,18 @@
     "ouvertes": [
      {
       "paire": "EURUSDT",
-      "valeur": 4879.32,
+      "valeur": 4873.03,
       "entree": 1.0884,
       "depuis": 1796864400000
      }
     ],
     "debut": 1793610833695,
-    "jours": 38.16,
+    "jours": 38.2,
     "arret": null
    },
    "demo": {
-    "valeur": 9812.7,
-    "dd": 0.0189,
+    "valeur": 9806.38,
+    "dd": 0.0194,
     "frais": 0,
     "hist": [
      [
@@ -969,7 +969,7 @@
      ],
      [
       "2026-12-10",
-      9812.7
+      9806.38
      ]
     ],
     "nTrades": 4,
@@ -1030,7 +1030,7 @@
     "ouvertes": [
      {
       "paire": "EURUSDT",
-      "valeur": 4900.03,
+      "valeur": 4893.71,
       "entree": 1.0884,
       "depuis": 1796864400000
      }
@@ -1046,7 +1046,7 @@
    "n": 34,
    "frais": 22.09,
    "debut": 1792195251497,
-   "jours": 54.54,
+   "jours": 54.58,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -1061,7 +1061,7 @@
    "n": 2,
    "frais": 1.17,
    "debut": 1792195251497,
-   "jours": 54.54,
+   "jours": 54.58,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -1076,7 +1076,7 @@
    "n": 43,
    "frais": 41.96,
    "debut": 1792969237038,
-   "jours": 45.58,
+   "jours": 45.62,
    "nT": 22,
    "n30": 22,
    "esp30": -0.1389,
@@ -1091,7 +1091,7 @@
    "n": 0,
    "frais": 0,
    "debut": 1793610833695,
-   "jours": 38.16,
+   "jours": 38.2,
    "nT": 0,
    "n30": 0,
    "esp30": null,
@@ -1270,7 +1270,7 @@
     "trades": [],
     "ouvertes": [],
     "debut": 1793610833695,
-    "jours": 38.16,
+    "jours": 38.2,
     "arret": null
    },
    "demo": {
@@ -1443,13 +1443,13 @@
   {
    "id": "S5",
    "nom": "S5 · Rotation momentum mensuelle",
-   "valeur": 9664.19,
+   "valeur": 9664.64,
    "dd": 0.0433,
    "investi": 0.026,
    "n": 3,
    "frais": 2.88,
    "debut": 1792969237038,
-   "jours": 45.58,
+   "jours": 45.62,
    "nT": 1,
    "n30": 1,
    "esp30": -1.7587,
