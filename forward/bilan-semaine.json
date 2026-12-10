@@ -1,15 +1,15 @@
 {
- "maj": 1796924369297,
- "du": 1796319569297,
- "au": 1796924369297,
+ "maj": 1796927991444,
+ "du": 1796323191444,
+ "au": 1796927991444,
  "verif": {
   "agents": {
    "ok": true,
-   "n": 874
+   "n": 875
   },
   "familles": {
    "ok": true,
-   "n": 1050
+   "n": 1058
   }
  },
  "agents": {
@@ -62,54 +62,74 @@
    "id": "prudente",
    "nom": "Prudente (tendance + régime + volatilité cible + pause Fed)",
    "note": "bitcoin + euro-dollar, avec frais",
-   "n": 0,
+   "n": 1,
    "gagnants": 0,
-   "reussite": null,
+   "reussite": 0,
    "gainMoy": 0,
-   "perteMoy": 0,
-   "esperance": null,
-   "total": 0,
-   "erreurs": [],
-   "action": null,
+   "perteMoy": -54.16872951069214,
+   "esperance": -54.16872951069214,
+   "total": -54.16872951069214,
+   "erreurs": [
+    {
+     "cause": "faux signal (tendance retournée juste après l’entrée)",
+     "n": 1
+    }
+   ],
+   "action": "Entrées trop tôt : demander une confirmation de plus avant d’entrer (liste de contrôle 3 sur 4).",
    "demo": {
     "nom": "Prudente (tendance + régime + volatilité cible + pause Fed)",
     "note": "démo sans frais",
-    "n": 0,
+    "n": 1,
     "gagnants": 0,
-    "reussite": null,
+    "reussite": 0,
     "gainMoy": 0,
-    "perteMoy": 0,
-    "esperance": null,
-    "total": 0,
-    "erreurs": [],
-    "action": null
+    "perteMoy": -39.72020955861262,
+    "esperance": -39.72020955861262,
+    "total": -39.72020955861262,
+    "erreurs": [
+     {
+      "cause": "faux signal (tendance retournée juste après l’entrée)",
+      "n": 1
+     }
+    ],
+    "action": "Entrées trop tôt : demander une confirmation de plus avant d’entrer (liste de contrôle 3 sur 4)."
    }
   },
   {
    "id": "regime",
    "nom": "Tendance lente + régime du bitcoin",
    "note": "bitcoin + euro-dollar, avec frais",
-   "n": 0,
+   "n": 1,
    "gagnants": 0,
-   "reussite": null,
+   "reussite": 0,
    "gainMoy": 0,
-   "perteMoy": 0,
-   "esperance": null,
-   "total": 0,
-   "erreurs": [],
-   "action": null,
+   "perteMoy": -47.035752494623026,
+   "esperance": -47.035752494623026,
+   "total": -47.035752494623026,
+   "erreurs": [
+    {
+     "cause": "faux signal (tendance retournée juste après l’entrée)",
+     "n": 1
+    }
+   ],
+   "action": "Entrées trop tôt : demander une confirmation de plus avant d’entrer (liste de contrôle 3 sur 4).",
    "demo": {
     "nom": "Tendance lente + régime du bitcoin",
     "note": "démo sans frais",
-    "n": 0,
+    "n": 1,
     "gagnants": 0,
-    "reussite": null,
+    "reussite": 0,
     "gainMoy": 0,
-    "perteMoy": 0,
-    "esperance": null,
-    "total": 0,
-    "erreurs": [],
-    "action": null
+    "perteMoy": -32.54619774085222,
+    "esperance": -32.54619774085222,
+    "total": -32.54619774085222,
+    "erreurs": [
+     {
+      "cause": "faux signal (tendance retournée juste après l’entrée)",
+      "n": 1
+     }
+    ],
+    "action": "Entrées trop tôt : demander une confirmation de plus avant d’entrer (liste de contrôle 3 sur 4)."
    }
   }
  ]
