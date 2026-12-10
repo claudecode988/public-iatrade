@@ -1,11 +1,11 @@
 {
- "maj": 1796909862037,
- "du": 1796305062037,
- "au": 1796909862037,
+ "maj": 1796913500069,
+ "du": 1796308700069,
+ "au": 1796913500069,
  "verif": {
   "agents": {
    "ok": true,
-   "n": 867
+   "n": 871
   },
   "familles": {
    "ok": true,
@@ -15,17 +15,17 @@
  "agents": {
   "nom": "Agents actuels",
   "note": "avec frais",
-  "n": 4,
+  "n": 5,
   "gagnants": 1,
-  "reussite": 0.25,
+  "reussite": 0.2,
   "gainMoy": 574.9418,
-  "perteMoy": -65.4898,
-  "esperance": 94.61809999999998,
-  "total": 378.4724,
+  "perteMoy": -66.3985,
+  "esperance": 61.86956,
+  "total": 309.3478,
   "erreurs": [
    {
     "cause": "stop touché",
-    "n": 3
+    "n": 4
    }
   ],
   "action": "Stop trop serré par rapport aux mouvements normaux : vérifier qu’il est au moins à 2 × la variation moyenne (ATR)."
