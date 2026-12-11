@@ -1,5 +1,5 @@
 {
- "maj": 1797015609721,
+ "maj": 1797019234867,
  "debut": 1793211782409,
  "geleeLe": "2026-10-28T18:21:56Z",
  "tf": "1 h",
@@ -10,8 +10,8 @@
   "heures",
   "fee"
  ],
- "decisions": 900,
- "passages": 862,
+ "decisions": 901,
+ "passages": 863,
  "trades": 15,
  "frais": 88.23,
  "glissement": 44.12,
@@ -21,9 +21,9 @@
  "gagne": 1029.97,
  "perdu": -652.41,
  "pf": 1.579,
- "valeur": 10352.21,
+ "valeur": 10363.14,
  "plusHaut": 10827.61,
- "baisse": 0.0439,
+ "baisse": 0.0429,
  "position": {
   "paire": "BNBUSDT",
   "sens": "short",
@@ -33,6 +33,6 @@
  },
  "retardMedianS": 33,
  "retardMaxS": 95,
- "dernierHash": "7ee28f4607e23ea7a4bf316b95cab4e936c00cccc4ed51de0c3d5310e7fdfb92",
+ "dernierHash": "55ca96a265ec69eb315b33e8c627c391c3515c5a36d0a4d7d3b5eac0f8ab8435",
  "faux": false
 }
